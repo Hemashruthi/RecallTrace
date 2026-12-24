@@ -6,7 +6,7 @@
 
 **Architecture** — A Python backend imports public notices into a local OpenSearch index. A multilingual embedding model supports semantic retrieval, and a bounded LangChain agent interprets the evidence using an online LLM. Python retains control of matching rules, source coverage, and response validation.
 
-**Tech stack** — Python, OpenSearch, LangChain, RAG, GroqCloud (proposed), multilingual E5 embeddings (proposed).
+**Tech stack** — Python, uv, Make, Ruff, OpenSearch, LangChain, RAG, GroqCloud (proposed), multilingual E5 embeddings (proposed).
 
 ## Reading order
 
@@ -18,6 +18,7 @@
 | [Models and costs](04-models-costs.md) | Verified free API options, embedding choice, local fallback and budget |
 | [Testing and evaluation](05-evaluation.md) | Labelled dataset, retrieval comparisons, correctness and failure tests |
 | [Implementation roadmap](06-roadmap.md) | Ordered, independently checkable implementation phases |
+| [Milestone handoff](07-milestone-handoff.md) | Staged implementation assignments and review checkpoints for coding assistants |
 
 ## Scope
 

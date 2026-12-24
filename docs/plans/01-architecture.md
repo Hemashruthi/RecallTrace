@@ -43,7 +43,7 @@ Source updates are independent of investigation requests. Cache public notices l
 
 ## Local development environment
 
-- Select a supported Python version compatible with the intended libraries (proposed Python 3.12) and pin dependencies after testing. Use a virtual environment.
+- Select a supported Python version compatible with the intended libraries (proposed Python 3.12). Use uv to manage the project, virtual environment, and locked dependencies. Provide Make targets for common tasks and use Ruff for Python linting and formatting. Define and verify the exact commands during foundation setup.
 - Use an official OpenSearch Docker image, checking that the chosen tag supports ARM64. Choose a maintained release with hybrid search support (2.19+ capability, prefer a supported 3.x release). Pin the exact image and client version together after validation.
 - Start with one primary shard per index and zero replicas for a local single node. Set JVM heap initially to 2 GB and the container VM memory to 6–8 GB, then measure. Keep data persistent.
 - Restrict OpenSearch to loopback with authentication. Store credentials in local environment variables. Keep source snapshots, model caches and index storage out of Git.
